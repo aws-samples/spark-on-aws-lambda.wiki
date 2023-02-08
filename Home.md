@@ -204,7 +204,7 @@ Check if the trust policy has the below configuration
         }
     ]
 }
-
+```
 Future Release:
 
 At AWS data lab team, we are working to together to add some additional features to this framework. Please let us know if you are interested in contributing.
