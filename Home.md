@@ -71,12 +71,12 @@ aws ecr create-repository --repository-name sparkonlambda --image-scanning-confi
 
 
 ```
-docker tag  sparkonlambda:latest 123456789012.dkr.ecr.us-east-1.amazonaws.com/sparkonlambda:latest</code> 
+docker tag  sparkonlambda:latest 123456789012.dkr.ecr.us-east-1.amazonaws.com/sparkonlambda:latest
 ```
 ###  Amazon ECR push to repository
 
 ```
-docker push <accountnumber>.dkr.ecr.us-east-1.amazonaws.com/sparkonlambda</code>
+docker push <accountnumber>.dkr.ecr.us-east-1.amazonaws.com/sparkonlambda
 ```
 
 
@@ -93,7 +93,7 @@ e.g.
          "Action":[
             "ecr:ListImages"
          ],
-         "Resource":"arn:aws:ecr:us-east-1:123456789012:repository/my-repo"
+         "Resource":"arn:aws:ecr:us-east-1:123456789012:repository/sparkonlambda"
       },
       {
          "Sid":"GetAuthorizationToken",
@@ -119,7 +119,7 @@ e.g.
                 "ecr:CompleteLayerUpload",
                 "ecr:PutImage"
          ],
-         "Resource":"arn:aws:ecr:us-east-1:123456789012:repository/<repository_name> or data-processing-ecs"
+         "Resource":"arn:aws:ecr:us-east-1:123456789012:repository/sparkonlambda"
       }
    ]
 }
@@ -127,15 +127,15 @@ e.g.
 
 ### <p><u>AWS Lambda task creation</u></p>
 
-* Create AWS Lambda function using the container option.
+* Create a new Lambda function: Navigate to the AWS Lambda service, and create a new function using the "Container Image" blueprint. Select the runtime that your container image is built for, and specify the repository and image name from the previous step.
 
-* Fill in the function name and the environment variable information. The environment variable can be the configuration input and output file locations or the configuration JSON file. e.g. configFileLocation
+* Grant permissions to the Lambda function: In the IAM service, attach the "LambdaExecutionRole" to the newly created Lambda function, granting it the necessary permissions to access the container image in ECR and Amazon S3.
 
-* Select the memory and timeout requirements, then configure the hardware, VPC, task role IAM, and enable logging in AWS Cloudwatch. Then click next.
+* Configure the Lambda function: Set the environment variables, memory size,VPC(if required),enable AWS Cloudwatch and timeout for the AWS Lambda function, and add any necessary triggers. 
 
-* For testing purpose, use a sample event to trigger the AWS lambda and watch the AWS Cloudwatch logs
+* Test the Lambda function: Use the AWS Management Console to test the Lambda function and verify that it's running as expected.
 
-* The AWS Lambda is ready for any external invocation
+
 
 #### Required Permission for creating AWS Lambda function
 
