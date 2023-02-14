@@ -24,7 +24,11 @@ This AWS sample is intended to show an example of a container-based approach. Th
 <p>Python code to read the csv file from the S3 location, process the data, and write it to the Amazon S3 location. This piece of code can be updated to add data processing logic and read and write different formats like Apache HUDI, Apache Delta Table, and Apache Iceberg. </p>
 
 #### spark-class
-<p>To add the jar files to the java path, use the unix command. <br>
+<p> spark-class is a script provided by Apache Spark that is used to launch Spark applications on a cluster or local mode. It is typically located in the bin directory of your Spark installation. The spark-class script sets up the classpath, system properties, and environment variables required to launch Spark, and then runs the specified class or script using the java command. It is designed to work with both Scala and Java applications.
+
+The spark-class script is typically invoked whenever you need to launch a Spark application on a cluster. This can include launching Spark applications from the command line, submitting Spark jobs to a cluster using the spark-submit command, or launching Spark shell sessions for Scala, Python, or R.
+
+In this code sample, we are substituting a local shell script for the existing spark-class shell script in order to run spark locally. <br>
 **Note :** Updates are required if JAVA_HOME and version have changed.
 
 ### <ins>VPC, Roles and Execution</ins>
