@@ -51,10 +51,10 @@ The spark-class script is typically invoked whenever you need to launch a Spark 
 In this code sample, we are substituting a local shell script for the existing spark-class shell script in order to run spark locally. <br>
 **Note :** Updates are required if JAVA_HOME and version have changed.
 
-### spark-scripts
+#### spark-scripts
 <p>Spark-scripts folder will contain all the pyspark scripts for various target framework integration like Apache HUDI, Apache Iceberg and Delta lake table.</p>
 
-### Spark_script_hudi.py
+##### Spark_script_hudi.py
 <p> This script is a PySpark script that can be used to read a CSV file from an S3 location, add a timestamp column to it, and write it to a Hudi table in another S3 location. The script is designed to be run on AWS Lambda, and it includes configuration settings for running PySpark in a serverless environment. The script can be customized by setting environment variables and modifying the configuration settings to meet the specific needs of your PySpark application.</p> 
 
 
