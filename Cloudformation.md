@@ -22,7 +22,7 @@ Replace <your region> with the AWS region where you want to deploy the applicati
 This command publishes the SAM application to the AWS Serverless Application Repository. The **packaged-template.yaml** file is the output from the previous step.
 
 ### Alternative Solution
-# To deploy directly use sam deploy
+### To deploy directly use sam deploy
 `sam deploy --template-file sam-template.yaml --stack-name spark-on-lambda-stack --capabilities CAPABILITY_IAM CAPABILITY_NAMED_IAM --resolve-s3 --image-repository 1111111.dkr.ecr.us-east-1.amazonaws.com/sparkonlambda-spark-on-lambda-image-builder --parameter-overrides  'ParameterKey=ScriptBucket,ParameterValue=abc ParameterKey=SparkScript,ParameterValue=opt/asda.py ParameterKey=ImageUri,ParameterValue=1111111.dkr.ecr.us-east-1.amazonaws.com/sparkonlambda-spark-on-lambda-image-builder:latest'`
 
 
