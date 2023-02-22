@@ -1,3 +1,4 @@
+
 ### Introduction
 AWS Serverless Application Model (SAM) is a framework for building serverless applications on AWS. It provides a simplified way to define the Amazon API Gateway APIs, AWS Lambda functions, and Amazon DynamoDB tables needed by your serverless application. One key advantage of SAM is that it simplifies the deployment process for AWS Lambda functions by abstracting away many of the complexities of AWS CloudFormation. With SAM, you can package your Lambda functions and other resources into a single deployment package, and then deploy that package using simple AWS CLI commands or through a pipeline in AWS CodePipeline.
 
