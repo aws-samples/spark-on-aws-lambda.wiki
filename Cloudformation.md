@@ -9,6 +9,7 @@ This document provides instructions for deploying an AWS SAM (Serverless Applica
 ### 1. Deploy the docker image builder stack:
 
 Clone the Github repository and change the directory to cloudformation folder.
+
 `git clone [<repository-name>](https://github.com/aws-samples/spark-on-aws-lambda.git)`
 
 Run the below command with stack-name your choice
