@@ -238,6 +238,6 @@ Check if the trust policy has the below configuration
     ]
 }
 ```
-Future Release:
+Support Model:
+The support modal is open source with MIT-0 license. Any updates to the code will maintained by users and the open-source community
 
-At AWS data lab team, we are working to together to add some additional features to this framework. Please let us know if you are interested in contributing.
