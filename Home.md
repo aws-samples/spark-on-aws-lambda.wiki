@@ -238,6 +238,7 @@ Check if the trust policy has the below configuration
     ]
 }
 ```
-Support Model:
-The support modal is open source with MIT-0 license. Any updates to the code will maintained by users and the open-source community
+### License:
+
+License-https://github.com/aws-samples/spark-on-aws-lambda/blob/main/LICENSE
 
