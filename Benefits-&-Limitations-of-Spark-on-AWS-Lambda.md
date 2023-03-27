@@ -3,12 +3,11 @@
 ### Batch Workloads
 * **Cost effective:** Tested workloads from 50MB to 300MB per payload on the Spark on Lambda Framework. It consumes 1.5 to 2GB AWS Lambda Memory and takes under a 1 min. 
 
+* **Faster Startup time :** The Spark start up is improved and it is few seconds compared to a cluster solutions. Some of simple testing showed performance of 30s to 1 min for batch loads.
 
-
+* **Ideal for streaming :** With faster startup time, it becomes a good candidate for streaming workloads. The batch size of the workloads can controlled using the Kinesis/Kafka Lambda triggers.
 
 # Limitations:-
-
-
 
 ### Streaming:
 *  Kafka AWS Lambda trigger has a limitation of 6 MB per payload. Please ensure that you configure the batch size in the trigger to control the volume.
