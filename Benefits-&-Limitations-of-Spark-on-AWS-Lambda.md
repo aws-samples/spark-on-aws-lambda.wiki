@@ -14,3 +14,4 @@
 *  Kafka AWS Lambda trigger has a limitation of 6 MB per payload. Please ensure that you configure the batch size in the trigger to control the volume.
 * As of now, Single AWS Lambda execution is tested and functional. Triggering multiple AWS Lambda containers and writing to Apache HUDI is pending. 
 * The event parameter from AWS Lambda to be passed into the Spark script as parameters.
+* We still need to test concurrent processing with multiple Lambdas running simultaneously.
