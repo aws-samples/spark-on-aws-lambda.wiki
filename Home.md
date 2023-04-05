@@ -63,7 +63,7 @@ In this code sample, we are substituting a local shell script for the existing s
 ##### sample-spark-script-csv-to-delta-table.py
 <p> This script is a PySpark script that can be used to read a CSV file from an S3 location, add a timestamp column to it, and write it to a Delta table in another Amazon S3 location.</p> 
 
-####download_jar.sh
+#### download_jar.sh
 <p>The shell script downloads all the required jar files for the ACID frameworks like Apache HUDI, Apache Iceberg and Apache Delta table. It is based on the FRAMEWORK argument in the docker file while building the image</p>
 
 ### <ins>VPC, Roles and Execution</ins>
