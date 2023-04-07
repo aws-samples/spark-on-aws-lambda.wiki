@@ -27,7 +27,9 @@ At present, on Amazon EMR and AWS Glue, the PySpark script will need to be run o
 
 This AWS sample is intended to show an example of a container-based approach. 
 
-
+#### Support Model
+Disclaimer: At present AWS team is not planning to support the Github. The support model is open-source and the community. 
+MIT-0 license.
 
 ####  DockerFile 
 <p>The DockerFile builds the image using an AWS based image for Python 3.8. During the build process, it installs PySpark, copies all the required files, and sets the credentials locally on the container. </p>
