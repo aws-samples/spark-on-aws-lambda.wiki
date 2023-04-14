@@ -1,4 +1,4 @@
-<h1><p><u>Spark on AWS Lambda(SoAL-framework)</u></p></h1>
+<h1><p>Spark on AWS Lambda(SoAL-framework)</p></h1>
 
 
 ### Introduction
