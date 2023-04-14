@@ -1,4 +1,4 @@
-### Spark on AWS Lambda(SoAL-framework)
+### Spark on AWS Lambda (SoAL-framework)
 
 
 ### Introduction
