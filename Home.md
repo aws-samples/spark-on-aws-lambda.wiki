@@ -14,7 +14,7 @@ Once the container is deployed on AWS Lambda, it remains the same until the func
 
 The Spark logs will part of the AWS Lambda logs stored in AWS Cloudwatch.
 
-![Architecture](https://github.com/aws-samples/spark-on-aws-lambda/blob/main/Architecture-Diagram.jpg)
+[![[Architecture](https://github.com/aws-samples/spark-on-aws-lambda/blob/main/images/SoAL-Architecture.jpg](https://github.com/aws-samples/spark-on-aws-lambda/blob/main/images/SoAL-Architecture.jpg))](https://github.com/aws-samples/spark-on-aws-lambda/blob/main/images/SoAL-Architecture.jpg)
 ***
 
 ### Current Challenge
