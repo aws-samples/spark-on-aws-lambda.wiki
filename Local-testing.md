@@ -1,5 +1,5 @@
 #### <p><u>High level steps to test the framework locally before using it AWS Lambda</u></p>
-
+#### If you are running on AMazon Linux 2023 you may run it bug, please use Amazon Linux 2
 
 Browse to the Docker folder with all the required files. Build the Docker image locally by executing the Dockerfile locally.
 
